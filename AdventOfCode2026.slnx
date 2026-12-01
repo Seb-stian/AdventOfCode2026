@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AOC.Shared/AOC.Shared.csproj" />
+  <Project Path="src/Day1/Day1.csproj" Id="9d0be734-f548-4063-85f2-02ae3ce05c42" />
+</Solution>
