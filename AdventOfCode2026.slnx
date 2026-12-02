@@ -4,4 +4,5 @@
   </Folder>
   <Project Path="src/AOC.Shared/AOC.Shared.csproj" />
   <Project Path="src/Day1/Day1.csproj" Id="9d0be734-f548-4063-85f2-02ae3ce05c42" />
+  <Project Path="src/Day2/Day2.csproj" Id="1844e072-2dbb-4820-b06d-79e437827437" />
 </Solution>
