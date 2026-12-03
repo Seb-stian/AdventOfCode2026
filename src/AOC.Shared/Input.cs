@@ -41,4 +41,20 @@ public static class Input
     {
         return GetEmbeddedResourceLineValues(name, int.Parse);
     }
+
+    public static Span2D<char> GetEmbeddedResourceGrid(string name)
+    {
+        var lines = GetEmbeddedResourceLines(name).Where(line => !string.IsNullOrEmpty(line)).ToArray();
+        var width = lines[0].Length;
+        var height = lines.Length;
+        var span = new Span<char>(new char[width * height]);
+        for (var y = 0; y < height; y++)
+        {
+            for (var x = 0; x < width; x++)
+            {
+                span[y * width + x] = lines[y][x];
+            }
+        }
+        return new Span2D<char>(span, width);
+    }
 }
