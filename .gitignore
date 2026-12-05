@@ -361,3 +361,16 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+src/**/README.md
+src/**/input.txt
+/src/Day5/input.txt
+/src/Day5/README.md
+/src/Day4/README.md
+/src/Day4/input.txt
+/src/Day3/input.txt
+/src/Day3/README.md
+/src/Day2/input.txt
+/src/Day2/README.md
+/src/Day1/input.txt
+/src/Day1/README.md
